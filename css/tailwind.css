@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Italiana:wght@400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Colors - Warm saffron that suggests culinary richness and craft */
+    --color-primary: #D4761A; /* orange-600 */
+    --color-primary-50: #FEF7ED;
+    --color-primary-100: #FDECD1;
+    --color-primary-200: #FBD6A3;
+    --color-primary-300: #F8BA6A;
+    --color-primary-400: #F59A3F;
+    --color-primary-500: #F17F1A;
+    --color-primary-600: #D4761A; /* Primary */
+    --color-primary-700: #B35710;
+    --color-primary-800: #8F4510;
+    --color-primary-900: #743A11;
+
+    /* Secondary Colors - Earthy brown grounding professional warmth and reliability */
+    --color-secondary: #8B4513; /* brown-700 */
+    --color-secondary-50: #F8F4F0;
+    --color-secondary-100: #EDE3D8;
+    --color-secondary-200: #D9C4B0;
+    --color-secondary-300: #C19F81;
+    --color-secondary-400: #A97B59;
+    --color-secondary-500: #9A6240;
+    --color-secondary-600: #8B4513; /* Secondary */
+    --color-secondary-700: #733A10;
+    --color-secondary-800: #5E3110;
+    --color-secondary-900: #4D2A10;
+
+    /* Accent Colors - Golden highlight for special menu items and moments */
+    --color-accent: #E8B547; /* yellow-600 */
+    --color-accent-50: #FEFBF0;
+    --color-accent-100: #FDF5D9;
+    --color-accent-200: #FBEAB3;
+    --color-accent-300: #F7D983;
+    --color-accent-400: #F2C551;
+    --color-accent-500: #E8B547; /* Accent */
+    --color-accent-600: #D19A2A;
+    --color-accent-700: #AE7A1F;
+    --color-accent-800: #8D611D;
+    --color-accent-900: #74501C;
+
+    /* Background Colors - Warm cream canvas that enhances food photography */
+    --color-background: #FEFCF8; /* warmGray-50 */
+    --color-background-dark: #F5F2ED; /* warmGray-100 */
+
+    /* Surface Colors - Subtle depth for cards and content sections */
+    --color-surface: #F5F2ED; /* warmGray-100 */
+    --color-surface-hover: #EBE6DF;
+    --color-surface-active: #E1DAD1;
+
+    /* Text Colors */
+    --color-text-primary: #2C1810; /* brown-900 */
+    --color-text-secondary: #5D4E42; /* brown-600 */
+    --color-text-tertiary: #8B7A6E;
+    --color-text-inverse: #FEFCF8;
+
+    /* Success Colors - Fresh herb green for positive confirmations */
+    --color-success: #7A8450; /* olive-600 */
+    --color-success-50: #F5F7F0;
+    --color-success-100: #E8ECDB;
+    --color-success-200: #D1DABA;
+    --color-success-300: #B3C291;
+    --color-success-400: #96A96D;
+    --color-success-500: #7A8450; /* Success */
+    --color-success-600: #647040;
+    --color-success-700: #4F5A35;
+    --color-success-800: #41492E;
+    --color-success-900: #383E28;
+
+    /* Warning Colors - Caramelized amber for gentle urgency without alarm */
+    --color-warning: #C17817; /* amber-700 */
+    --color-warning-50: #FEF8ED;
+    --color-warning-100: #FDECD1;
+    --color-warning-200: #FBD6A3;
+    --color-warning-300: #F8BA6A;
+    --color-warning-400: #F49A3F;
+    --color-warning-500: #E8841A;
+    --color-warning-600: #C17817; /* Warning */
+    --color-warning-700: #9F5E12;
+    --color-warning-800: #814C13;
+    --color-warning-900: #6C4013;
+
+    /* Error Colors - Paprika red that signals concern with warmth */
+    --color-error: #A0442C; /* red-800 */
+    --color-error-50: #FDF4F2;
+    --color-error-100: #FAE5E1;
+    --color-error-200: #F5CFC8;
+    --color-error-300: #EDAFA3;
+    --color-error-400: #E18270;
+    --color-error-500: #D05E47;
+    --color-error-600: #BD4530;
+    --color-error-700: #A0442C; /* Error */
+    --color-error-800: #833928;
+    --color-error-900: #6D3426;
+
+    /* Border Colors */
+    --color-border: #F5F2ED; /* warmGray-100 */
+    --color-border-light: #EBE6DF;
+    --color-border-dark: #D9D0C5;
+
+    /* Shadow Colors */
+    --shadow-warm: 0 4px 12px rgba(212, 118, 26, 0.15);
+    --shadow-warm-sm: 0 2px 6px rgba(212, 118, 26, 0.1);
+    --shadow-warm-lg: 0 8px 24px rgba(212, 118, 26, 0.2);
+    --shadow-warm-xl: 0 12px 36px rgba(212, 118, 26, 0.25);
+  }
+
+  body {
+    @apply bg-background text-text-primary font-body;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl lg:text-4xl font-semibold leading-snug;
+  }
+
+  h4 {
+    @apply text-xl md:text-2xl lg:text-3xl font-semibold leading-snug;
+  }
+
+  h5 {
+    @apply text-lg md:text-xl lg:text-2xl font-semibold leading-normal;
+  }
+
+  h6 {
+    @apply text-base md:text-lg lg:text-xl font-semibold leading-normal;
+  }
+
+  p {
+    @apply text-base md:text-lg leading-relaxed;
+  }
+
+  a {
+    @apply transition-colors duration-300 ease-out;
+  }
+
+  button {
+    @apply transition-all duration-300 ease-out;
+  }
+}
+
+@layer components {
+  /* Button Styles */
+  .btn {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-lg font-cta font-semibold transition-all duration-300 ease-out;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white hover:bg-primary-700 active:bg-primary-800 shadow-warm-sm hover:shadow-warm;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-white hover:bg-secondary-700 active:bg-secondary-800 shadow-warm-sm hover:shadow-warm;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-text-primary hover:bg-accent-600 active:bg-accent-700 shadow-warm-sm hover:shadow-warm;
+  }
+
+  .btn-outline {
+    @apply border-2 border-primary text-primary hover:bg-primary hover:text-white active:bg-primary-700;
+  }
+
+  .btn-ghost {
+    @apply text-primary hover:bg-primary-50 active:bg-primary-100;
+  }
+
+  /* Card Styles */
+  .card {
+    @apply bg-surface rounded-lg border border-border transition-all duration-300 ease-out;
+  }
+
+  .card-elevated {
+    @apply card shadow-warm hover:shadow-warm-lg;
+  }
+
+  .card-menu {
+    @apply card-elevated p-6 hover:scale-[1.02] cursor-pointer;
+  }
+
+  /* Form Styles */
+  .form-input {
+    @apply w-full px-4 py-3 bg-background border border-border rounded-lg text-text-primary placeholder-text-tertiary focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300 ease-out;
+  }
+
+  .form-label {
+    @apply block text-sm font-medium text-text-secondary mb-2;
+  }
+
+  .form-error {
+    @apply text-sm text-error mt-1;
+  }
+
+  .form-success {
+    @apply text-sm text-success mt-1;
+  }
+
+  /* Section Styles */
+  .section {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  .section-alt {
+    @apply section bg-surface;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Typography Utilities */
+  .text-accent-script {
+    @apply font-accent text-accent;
+  }
+
+  .text-gradient-primary {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+
+  /* Animation Utilities */
+  .animate-fade-in {
+    animation: fadeIn 400ms ease-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 400ms ease-out;
+  }
+
+  .animate-stagger-1 {
+    animation-delay: 100ms;
+  }
+
+  .animate-stagger-2 {
+    animation-delay: 200ms;
+  }
+
+  .animate-stagger-3 {
+    animation-delay: 300ms;
+  }
+
+  .animate-stagger-4 {
+    animation-delay: 400ms;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .shadow-warm-custom {
+    box-shadow: var(--shadow-warm);
+  }
+
+  .shadow-warm-sm-custom {
+    box-shadow: var(--shadow-warm-sm);
+  }
+
+  .shadow-warm-lg-custom {
+    box-shadow: var(--shadow-warm-lg);
+  }
+
+  .shadow-warm-xl-custom {
+    box-shadow: var(--shadow-warm-xl);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
